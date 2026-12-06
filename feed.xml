@@ -6,7 +6,16 @@
     <atom:link href="https://baggins-of-the-shire.github.io/first-year/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Mushrooms and wildlife from a year of walking one neighborhood slowly.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 13 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Chipmunk on watch</title>
+      <link>https://baggins-of-the-shire.github.io/first-year/#chipmunk-branch</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/first-year/#chipmunk-branch</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/first-year/images/2026-08-03-chipmunk-branch.jpg" alt="A chipmunk stands upright against a fallen branch on the dark woodland floor, forepaws raised, looking back over its shoulder through the leaves." width="800"></p><p>Chipmunk on watch, the tangle of fallen branches.</p><p>A chipmunk stands upright against a fallen branch on the dark woodland floor, forepaws raised, looking back over its shoulder through the leaves.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/first-year/images/2026-08-03-chipmunk-branch.jpg" length="437223" type="image/jpeg"/>
+      <category>passing</category>
+    </item>
     <item>
       <title>Owl turned away</title>
       <link>https://baggins-of-the-shire.github.io/first-year/#young-owl-behind</link>
