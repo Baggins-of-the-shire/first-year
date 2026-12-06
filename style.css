@@ -60,12 +60,15 @@ main > .plate:first-child {
   margin-top: 3rem;
 }
 
+/* Natural aspect, so a tall photo stands whole instead of being cropped
+   to 3:2. Capped by the viewport so it never towers on a wide screen. */
 .plate img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  max-height: 85vh;
+  margin: 0 auto;
 }
 
 .plate a.zoom {
